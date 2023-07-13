@@ -1,6 +1,7 @@
 # Peer-reviewed projects:  
 
-<span style="color:blue">some *blue* text</span>.  
+
+***
 
 # Personal Projects:  
 ## Chicken Coop Controller
