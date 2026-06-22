@@ -10,9 +10,9 @@ Built a system of edge computing devices to collect telemetry in the sugar house
 [Link](https://github.com/jeremymatt/sugar_house_monitor/wiki)
 
 ## 3D modeling
-3D print models created to solve problems ranging from my dog rolling the truck windows down to battery storage and organization.
+3D print models created to solve problems ranging from my dog rolling the truck windows down to battery storage and organization.  
 [Link](https://github.com/jeremymatt/3D_models/wiki)
 
 ## Image Sorter
 Written to quickly organize cluttered and duplicated family photos.  Navigation and sorting photos into user-defined directories is accomplished using keyboard shortcuts.  
-[Image Sorter wiki](https://github.com/jeremymatt/coop_controller/wiki)  
+[Link](https://github.com/jeremymatt/coop_controller/wiki)  
